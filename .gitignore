@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Environment variables (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Build outputs & caches
+.next/
+out/
+dist/
+build/
+.turbo/
+.expo/
+web-build/
+coverage/
+*.tsbuildinfo
+
+# Logs & OS files
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
